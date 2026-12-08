@@ -8,6 +8,7 @@ import androidx.preference.ListPreference
 import androidx.preference.PreferenceFragmentCompat
 import de.froehlichmedia.adaptkey.R
 import de.froehlichmedia.adaptkey.settings.SettingsActivity
+import de.froehlichmedia.adaptkey.settings.SettingsScreens
 import de.froehlichmedia.adaptkey.settings.SettingsStore
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -57,10 +58,17 @@ class ApostropheKeyModeRoboTest {
         assertEquals(byDefault + 1, charKeyCount(LayoutKind.LATIN_QWERTZ, ApostropheKeyMode.ALL))
     }
     
+    /** The settings sub-screen holding the apostrophe row (opened above the root, which inflates every screen). */
+    private fun openLayoutScreen(): PreferenceFragmentCompat {
+        val intent = SettingsActivity.intentFor(RuntimeEnvironment.getApplication(), SettingsScreens.LAYOUT)
+        val activity = Robolectric.buildActivity(SettingsActivity::class.java, intent).setup().get()
+        activity.supportFragmentManager.executePendingTransactions()
+        return activity.supportFragmentManager.findFragmentById(R.id.settings_container) as PreferenceFragmentCompat
+    }
+    
     @Test
     fun `the settings row lists the enum values and defaults to English only`() {
-        val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
-        val fragment = activity.supportFragmentManager.findFragmentById(R.id.settings_container) as PreferenceFragmentCompat
+        val fragment = openLayoutScreen()
         val preference = fragment.findPreference<ListPreference>(SettingsStore.KEY_APOSTROPHE_KEY_MODE)
         assertNotNull(preference)
         
@@ -76,8 +84,7 @@ class ApostropheKeyModeRoboTest {
         val prefs = SettingsStore.prefs(RuntimeEnvironment.getApplication())
         prefs.edit().putBoolean(SettingsStore.KEY_LEGACY_APOSTROPHE_KEY, true).commit()
         
-        val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
-        val fragment = activity.supportFragmentManager.findFragmentById(R.id.settings_container) as PreferenceFragmentCompat
+        val fragment = openLayoutScreen()
         
         assertEquals("all", fragment.findPreference<ListPreference>(SettingsStore.KEY_APOSTROPHE_KEY_MODE)!!.value)
         assertEquals("all", prefs.getString(SettingsStore.KEY_APOSTROPHE_KEY_MODE, null))
