@@ -516,5 +516,7 @@
     <string name="keyboard_skin_gboard">Gboard-Stil (folgt dem System)</string>
     <string name="keyboard_skin_gboard_light">Gboard-Stil hell</string>
     <string name="keyboard_skin_gboard_dark">Gboard-Stil dunkel</string>
+    <string name="settings_search_hint">Einstellungen durchsuchen</string>
+    <string name="settings_search_no_results">Keine passenden Einstellungen</string>
 </resources>
 

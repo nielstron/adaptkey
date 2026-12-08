@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard style (sumusunod sa system)</string>
     <string name="keyboard_skin_gboard_light">Gboard style, maliwanag</string>
     <string name="keyboard_skin_gboard_dark">Gboard style, madilim</string>
+    <string name="settings_search_hint">Maghanap sa mga setting</string>
+    <string name="settings_search_no_results">Walang tugmang setting</string>
 </resources>
 

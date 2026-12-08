@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Stil Gboard (urmează sistemul)</string>
     <string name="keyboard_skin_gboard_light">Stil Gboard deschis</string>
     <string name="keyboard_skin_gboard_dark">Stil Gboard întunecat</string>
+    <string name="settings_search_hint">Caută în setări</string>
+    <string name="settings_search_no_results">Nicio setare potrivită</string>
 </resources>
 

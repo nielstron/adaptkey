@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gaya Gboard (ikut sistem)</string>
     <string name="keyboard_skin_gboard_light">Gaya Gboard cerah</string>
     <string name="keyboard_skin_gboard_dark">Gaya Gboard gelap</string>
+    <string name="settings_search_hint">Cari tetapan</string>
+    <string name="settings_search_no_results">Tiada tetapan yang sepadan</string>
 </resources>
 

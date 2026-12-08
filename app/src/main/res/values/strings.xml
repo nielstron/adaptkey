@@ -559,5 +559,7 @@
     <string name="keyboard_skin_gboard">Gboard style (follows system)</string>
     <string name="keyboard_skin_gboard_light">Gboard style light</string>
     <string name="keyboard_skin_gboard_dark">Gboard style dark</string>
+    <string name="settings_search_hint">Search settings</string>
+    <string name="settings_search_no_results">No matching settings</string>
 </resources>
 

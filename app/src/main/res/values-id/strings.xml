@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gaya Gboard (ikuti sistem)</string>
     <string name="keyboard_skin_gboard_light">Gaya Gboard terang</string>
     <string name="keyboard_skin_gboard_dark">Gaya Gboard gelap</string>
+    <string name="settings_search_hint">Cari pengaturan</string>
+    <string name="settings_search_no_results">Tidak ada pengaturan yang cocok</string>
 </resources>
 

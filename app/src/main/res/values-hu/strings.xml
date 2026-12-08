@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard stílus (a rendszert követi)</string>
     <string name="keyboard_skin_gboard_light">Gboard stílus, világos</string>
     <string name="keyboard_skin_gboard_dark">Gboard stílus, sötét</string>
+    <string name="settings_search_hint">Keresés a beállításokban</string>
+    <string name="settings_search_no_results">Nincs egyező beállítás</string>
 </resources>
 

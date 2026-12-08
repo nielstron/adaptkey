@@ -516,5 +516,7 @@
     <string name="keyboard_skin_gboard">Στυλ Gboard (ακολουθεί το σύστημα)</string>
     <string name="keyboard_skin_gboard_light">Στυλ Gboard, ανοιχτό</string>
     <string name="keyboard_skin_gboard_dark">Στυλ Gboard, σκούρο</string>
+    <string name="settings_search_hint">Αναζήτηση ρυθμίσεων</string>
+    <string name="settings_search_no_results">Δεν βρέθηκαν ρυθμίσεις</string>
 </resources>
 

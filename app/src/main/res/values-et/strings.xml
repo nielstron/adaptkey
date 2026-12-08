@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboardi stiil (järgib süsteemi)</string>
     <string name="keyboard_skin_gboard_light">Gboardi stiil, hele</string>
     <string name="keyboard_skin_gboard_dark">Gboardi stiil, tume</string>
+    <string name="settings_search_hint">Otsi seadetest</string>
+    <string name="settings_search_no_results">Sobivaid seadeid ei leitud</string>
 </resources>
 

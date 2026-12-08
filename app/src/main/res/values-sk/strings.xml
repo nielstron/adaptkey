@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Štýl Gboard (podľa systému)</string>
     <string name="keyboard_skin_gboard_light">Štýl Gboard, svetlý</string>
     <string name="keyboard_skin_gboard_dark">Štýl Gboard, tmavý</string>
+    <string name="settings_search_hint">Hľadať v nastaveniach</string>
+    <string name="settings_search_no_results">Žiadne zodpovedajúce nastavenia</string>
 </resources>
 

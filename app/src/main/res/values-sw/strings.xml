@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Mtindo wa Gboard (hufuata mfumo)</string>
     <string name="keyboard_skin_gboard_light">Mtindo wa Gboard, mwangavu</string>
     <string name="keyboard_skin_gboard_dark">Mtindo wa Gboard, mweusi</string>
+    <string name="settings_search_hint">Tafuta mipangilio</string>
+    <string name="settings_search_no_results">Hakuna mipangilio inayolingana</string>
 </resources>
 

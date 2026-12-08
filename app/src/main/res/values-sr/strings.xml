@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard стил (прати систем)</string>
     <string name="keyboard_skin_gboard_light">Gboard стил, светли</string>
     <string name="keyboard_skin_gboard_dark">Gboard стил, тамни</string>
+    <string name="settings_search_hint">Претражи подешавања</string>
+    <string name="settings_search_no_results">Нема одговарајућих подешавања</string>
 </resources>
 

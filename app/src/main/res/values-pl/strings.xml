@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Styl Gboard (zgodnie z systemem)</string>
     <string name="keyboard_skin_gboard_light">Styl Gboard, jasny</string>
     <string name="keyboard_skin_gboard_dark">Styl Gboard, ciemny</string>
+    <string name="settings_search_hint">Szukaj w ustawieniach</string>
+    <string name="settings_search_no_results">Brak pasujących ustawień</string>
 </resources>
 

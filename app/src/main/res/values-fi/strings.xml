@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard-tyyli (seuraa järjestelmää)</string>
     <string name="keyboard_skin_gboard_light">Gboard-tyyli, vaalea</string>
     <string name="keyboard_skin_gboard_dark">Gboard-tyyli, tumma</string>
+    <string name="settings_search_hint">Hae asetuksista</string>
+    <string name="settings_search_no_results">Ei vastaavia asetuksia</string>
 </resources>
 

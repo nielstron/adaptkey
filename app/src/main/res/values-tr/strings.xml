@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard stili (sistemi izler)</string>
     <string name="keyboard_skin_gboard_light">Gboard stili, açık</string>
     <string name="keyboard_skin_gboard_dark">Gboard stili, koyu</string>
+    <string name="settings_search_hint">Ayarlarda ara</string>
+    <string name="settings_search_no_results">Eşleşen ayar yok</string>
 </resources>
 

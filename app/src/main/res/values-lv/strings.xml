@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard stils (atbilstoši sistēmai)</string>
     <string name="keyboard_skin_gboard_light">Gboard stils, gaišs</string>
     <string name="keyboard_skin_gboard_dark">Gboard stils, tumšs</string>
+    <string name="settings_search_hint">Meklēt iestatījumos</string>
+    <string name="settings_search_no_results">Nav atbilstošu iestatījumu</string>
 </resources>
 

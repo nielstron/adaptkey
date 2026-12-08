@@ -456,5 +456,7 @@
     <string name="keyboard_skin_gboard">Gboard-stil (følger systemet)</string>
     <string name="keyboard_skin_gboard_light">Gboard-stil, lys</string>
     <string name="keyboard_skin_gboard_dark">Gboard-stil, mørk</string>
+    <string name="settings_search_hint">Søk i innstillinger</string>
+    <string name="settings_search_no_results">Ingen samsvarende innstillinger</string>
 </resources>
 
