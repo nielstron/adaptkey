@@ -69,9 +69,9 @@ class SettingsSearchIndexRoboTest {
     fun `typical queries find their setting first`() {
         assertEquals("d06_key_haptics", top("vibr"))
         assertEquals("d06_key_haptics", top("haptic"))
-        assertEquals("d515_apostrophe_key", top("apostrohpe"))
-        assertEquals("d515_apostrophe_key", top("'"))
-        assertEquals("d515_apostrophe_key", top("quote"))
+        assertEquals("apostrophe_key_mode", top("apostrohpe"))
+        assertEquals("apostrophe_key_mode", top("'"))
+        assertEquals("apostrophe_key_mode", top("quote"))
         assertEquals("d278_backup", top("export"))
         assertEquals(SettingsScreens.BACKUP_DIAGNOSTICS.id, top("backup"))
         assertEquals("c09_number_row", top("number row"))
@@ -81,6 +81,9 @@ class SettingsSearchIndexRoboTest {
         assertTrue(index.search("-").isEmpty())
         assertTrue(index.search("›").isEmpty())
         assertEquals("d353_autocorrect_aggressiveness", top("autocorrect"))
+        assertEquals("keyboard_skin", top("gboard"))
+        assertEquals("show_key_hints", top("corner"))
+        assertEquals("contact_names_enabled", top("phone book"))
     }
 
     @Test
@@ -89,7 +92,7 @@ class SettingsSearchIndexRoboTest {
         assertEquals("d05_key_sound", top("lautstarke", german))
         assertEquals("d05_key_sound", top("Tastenton", german))
         assertEquals("d06_key_haptics", top("haptic", german))
-        assertEquals("d515_apostrophe_key", top("Hochkomma", german))
+        assertEquals("apostrophe_key_mode", top("Hochkomma", german))
     }
 
     @Test
