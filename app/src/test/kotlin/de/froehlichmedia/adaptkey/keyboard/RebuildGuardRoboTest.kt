@@ -38,7 +38,7 @@ class RebuildGuardRoboTest {
         view.layoutKind = view.layoutKind
         view.urlMode = view.urlMode
         view.emailMode = view.emailMode
-        view.showApostropheKeyOnNonEnglishLayouts = view.showApostropheKeyOnNonEnglishLayouts
+        view.apostropheKeyMode = view.apostropheKeyMode
         view.letterHints = HashMap(view.letterHints)
         view.showEmojiKey = view.showEmojiKey
         view.systemLocale = view.systemLocale
