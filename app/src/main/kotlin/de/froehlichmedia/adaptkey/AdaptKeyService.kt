@@ -1412,16 +1412,24 @@ class AdaptKeyService : InputMethodService() {
      * Loads the real per-language SQLite lexicons (importing the bundled assets on first run) on a
      * background thread and swaps them in on the main thread, so the heavy first-run import never
      * blocks the UI thread.
+     *
+     * Loads run one at a time: every write to the installed-languages prefs triggers one (an install
+     * writes several keys, an "already up to date" check writes one), and two overlapping loads opening
+     * or importing the same new database crash with "table already exists" / SQLITE_BUSY.
      */
     private fun loadDictionariesAsync() {
         Thread {
-            // Warm the per-language hint/abbreviation/diacritic caches off the main thread.
-            SettingsStore.prewarmLanguageResources(this, DictionaryLoader.activeLanguages(this))
-            val loaded = DictionaryLoader.loadStores(this)
-            maybeRunDailyExpirySweeps(loaded)
-            handler.post { installStores(loaded) }
+            synchronized(dictionaryLoadLock) {
+                // Warm the per-language hint/abbreviation/diacritic caches off the main thread.
+                SettingsStore.prewarmLanguageResources(this, DictionaryLoader.activeLanguages(this))
+                val loaded = DictionaryLoader.loadStores(this)
+                maybeRunDailyExpirySweeps(loaded)
+                handler.post { installStores(loaded) }
+            }
         }.start()
     }
+    
+    private val dictionaryLoadLock = Any()
     
     /**
      * D-389: once a day (throttled against the last real run, not this service's own lifecycle - a
