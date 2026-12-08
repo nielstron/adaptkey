@@ -551,5 +551,11 @@
     <string name="settings_screen_feedback_summary">Key sound and vibration</string>
     <string name="settings_screen_backup_diagnostics_summary">Export and import settings, diagnostic log</string>
     <string name="settings_screen_info_summary">Privacy, licence, version, introduction, feature overview</string>
+    <string name="keyboard_skin_title">Keyboard skin</string>
+    <string name="keyboard_skin_summary">The look of the keys, suggestion bar and panels. Classic is the original AdaptKey look; Gboard style uses softer colours, rounder keys and an accent-coloured Enter key.</string>
+    <string name="keyboard_skin_classic">Classic</string>
+    <string name="keyboard_skin_gboard">Gboard style (follows system)</string>
+    <string name="keyboard_skin_gboard_light">Gboard style light</string>
+    <string name="keyboard_skin_gboard_dark">Gboard style dark</string>
 </resources>
 

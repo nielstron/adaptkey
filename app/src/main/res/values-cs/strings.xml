@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Zvuk kláves a vibrace</string>
     <string name="settings_screen_backup_diagnostics_summary">Export a import nastavení, diagnostický protokol</string>
     <string name="settings_screen_info_summary">Soukromí, licence, verze, úvod, přehled funkcí</string>
+    <string name="keyboard_skin_title">Vzhled klávesnice</string>
+    <string name="keyboard_skin_summary">Vzhled kláves, lišty návrhů a panelů. Klasický je původní vzhled AdaptKey; styl Gboard používá jemnější barvy, kulatější klávesy a zvýrazněnou klávesu Enter.</string>
+    <string name="keyboard_skin_classic">Klasický</string>
+    <string name="keyboard_skin_gboard">Styl Gboard (podle systému)</string>
+    <string name="keyboard_skin_gboard_light">Styl Gboard, světlý</string>
+    <string name="keyboard_skin_gboard_dark">Styl Gboard, tmavý</string>
 </resources>
 

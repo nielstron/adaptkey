@@ -19,6 +19,7 @@ import de.froehlichmedia.adaptkey.suggestion.DataDiacriticFolding
 import de.froehlichmedia.adaptkey.suggestion.DiacriticFolding
 import de.froehlichmedia.adaptkey.suggestion.NoOpDiacriticFolding
 import de.froehlichmedia.adaptkey.suggestion.SuggestionConfig
+import de.froehlichmedia.adaptkey.theme.KeyboardSkin
 import de.froehlichmedia.adaptkey.touch.TypingPattern
 
 /**
@@ -136,6 +137,9 @@ object SettingsStore {
     // Whether the keys' corner long-press glyphs are drawn. Draw-only - the popup is unaffected.
     const val KEY_SHOW_KEY_HINTS = "show_key_hints"
     
+    // The keyboard skin (classic / gboard / gboard_light / gboard_dark), see KeyboardSkin.
+    const val KEY_KEYBOARD_SKIN = "keyboard_skin"
+    
     /**
      * D-389: epoch millis the daily [de.froehlichmedia.adaptkey.dictionary.LearnedWordExpirySweep] last
      * actually ran - internal throttling bookkeeping, not a user-facing setting (no `settings_*.xml`
@@ -249,6 +253,9 @@ object SettingsStore {
     /** Default for [KEY_SHOW_KEY_HINTS] (on - today's behaviour). */
     const val DEF_SHOW_KEY_HINTS = true
     
+    /** Default keyboard skin: classic, today's look. */
+    val DEF_KEYBOARD_SKIN = KeyboardSkin.DEFAULT.key
+    
     /**
      * @param context any valid context
      * @return the shared default preferences backing both the settings screen and this store
@@ -328,7 +335,8 @@ object SettingsStore {
             apostropheKeyModeKey = loadApostropheKeyMode(p),
             legacyShowApostropheKey = legacyApostropheKey,
             showBottomRowEmojiKey = p.getBoolean(KEY_SHOW_BOTTOM_ROW_EMOJI_KEY, DEF_SHOW_BOTTOM_ROW_EMOJI_KEY),
-            showKeyHints = p.getBoolean(KEY_SHOW_KEY_HINTS, DEF_SHOW_KEY_HINTS)
+            showKeyHints = p.getBoolean(KEY_SHOW_KEY_HINTS, DEF_SHOW_KEY_HINTS),
+            keyboardSkinKey = p.getString(KEY_KEYBOARD_SKIN, DEF_KEYBOARD_SKIN)
         )
         return SettingsMapper.toAdaptSettings(raw)
     }
@@ -587,6 +595,7 @@ object SettingsStore {
         KEY_SPACE_SWIPE_SCALE,
         KEY_FIELD_SWIPE_SCALE,
         KEY_BACKSPACE_REPEAT_INITIAL_DELAY,
+        KEY_KEYBOARD_SKIN,
         KEY_NUMBER_ROW,
         KEY_APOSTROPHE_KEY_MODE,
         KEY_COMBINED_KEY_MODE,

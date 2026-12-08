@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Tastelyd og vibrasjon</string>
     <string name="settings_screen_backup_diagnostics_summary">Eksport og import av innstillinger, diagnoselogg</string>
     <string name="settings_screen_info_summary">Personvern, lisens, versjon, introduksjon, funksjonsoversikt</string>
+    <string name="keyboard_skin_title">Tastaturutseende</string>
+    <string name="keyboard_skin_summary">Utseendet på tastene, forslagslinjen og panelene. Klassisk er AdaptKeys opprinnelige utseende; Gboard-stil bruker mykere farger, rundere taster og en fremhevet Enter-tast.</string>
+    <string name="keyboard_skin_classic">Klassisk</string>
+    <string name="keyboard_skin_gboard">Gboard-stil (følger systemet)</string>
+    <string name="keyboard_skin_gboard_light">Gboard-stil, lys</string>
+    <string name="keyboard_skin_gboard_dark">Gboard-stil, mørk</string>
 </resources>
 

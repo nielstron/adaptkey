@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Billentyűhang és rezgés</string>
     <string name="settings_screen_backup_diagnostics_summary">Beállítások exportálása és importálása, diagnosztikai napló</string>
     <string name="settings_screen_info_summary">Adatvédelem, licenc, verzió, bemutató, funkcióáttekintés</string>
+    <string name="keyboard_skin_title">Billentyűzet megjelenése</string>
+    <string name="keyboard_skin_summary">A billentyűk, a javaslatsáv és a panelek megjelenése. A Klasszikus az AdaptKey eredeti megjelenése; a Gboard stílus lágyabb színeket, kerekebb billentyűket és kiemelt Enter billentyűt használ.</string>
+    <string name="keyboard_skin_classic">Klasszikus</string>
+    <string name="keyboard_skin_gboard">Gboard stílus (a rendszert követi)</string>
+    <string name="keyboard_skin_gboard_light">Gboard stílus, világos</string>
+    <string name="keyboard_skin_gboard_dark">Gboard stílus, sötét</string>
 </resources>
 

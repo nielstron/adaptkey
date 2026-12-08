@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Son des touches et vibration</string>
     <string name="settings_screen_backup_diagnostics_summary">Exporter et importer les réglages, journal de diagnostic</string>
     <string name="settings_screen_info_summary">Confidentialité, licence, version, introduction, aperçu des fonctions</string>
+    <string name="keyboard_skin_title">Apparence du clavier</string>
+    <string name="keyboard_skin_summary">L\'apparence des touches, de la barre de suggestions et des panneaux. Classique est l\'apparence d\'origine d\'AdaptKey ; le style Gboard utilise des couleurs plus douces, des touches plus arrondies et une touche Entrée mise en valeur.</string>
+    <string name="keyboard_skin_classic">Classique</string>
+    <string name="keyboard_skin_gboard">Style Gboard (suit le système)</string>
+    <string name="keyboard_skin_gboard_light">Style Gboard clair</string>
+    <string name="keyboard_skin_gboard_dark">Style Gboard sombre</string>
 </resources>
 

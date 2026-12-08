@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Звук клавіш і вібрація</string>
     <string name="settings_screen_backup_diagnostics_summary">Експорт та імпорт налаштувань, журнал діагностики</string>
     <string name="settings_screen_info_summary">Конфіденційність, ліцензія, версія, вступ, огляд функцій</string>
+    <string name="keyboard_skin_title">Оформлення клавіатури</string>
+    <string name="keyboard_skin_summary">Вигляд клавіш, панелі підказок і панелей. Класичне — початкове оформлення AdaptKey; стиль Gboard використовує м\'якші кольори, заокруглені клавіші та виділену клавішу Enter.</string>
+    <string name="keyboard_skin_classic">Класичне</string>
+    <string name="keyboard_skin_gboard">Стиль Gboard (як у системі)</string>
+    <string name="keyboard_skin_gboard_light">Стиль Gboard, світлий</string>
+    <string name="keyboard_skin_gboard_dark">Стиль Gboard, темний</string>
 </resources>
 

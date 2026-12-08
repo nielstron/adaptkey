@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Düymə səsi və vibrasiya</string>
     <string name="settings_screen_backup_diagnostics_summary">Ayarların ixracı və idxalı, diaqnostika jurnalı</string>
     <string name="settings_screen_info_summary">Məxfilik, lisenziya, versiya, təqdimat, funksiyalara baxış</string>
+    <string name="keyboard_skin_title">Klaviatura görünüşü</string>
+    <string name="keyboard_skin_summary">Düymələrin, təklif zolağının və panellərin görünüşü. Klassik – AdaptKey-in orijinal görünüşüdür; Gboard üslubu daha yumşaq rənglər, daha yumru düymələr və vurğulanmış Enter düyməsi istifadə edir.</string>
+    <string name="keyboard_skin_classic">Klassik</string>
+    <string name="keyboard_skin_gboard">Gboard üslubu (sistemə uyğun)</string>
+    <string name="keyboard_skin_gboard_light">Gboard üslubu, açıq</string>
+    <string name="keyboard_skin_gboard_dark">Gboard üslubu, tünd</string>
 </resources>
 

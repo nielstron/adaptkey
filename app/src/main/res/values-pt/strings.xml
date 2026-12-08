@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Som das teclas e vibração</string>
     <string name="settings_screen_backup_diagnostics_summary">Exportar e importar configurações, registro de diagnóstico</string>
     <string name="settings_screen_info_summary">Privacidade, licença, versão, introdução, visão geral dos recursos</string>
+    <string name="keyboard_skin_title">Aparência do teclado</string>
+    <string name="keyboard_skin_summary">A aparência das teclas, da barra de sugestões e dos painéis. Clássico é a aparência original do AdaptKey; o estilo Gboard usa cores mais suaves, teclas mais arredondadas e uma tecla Enter destacada.</string>
+    <string name="keyboard_skin_classic">Clássico</string>
+    <string name="keyboard_skin_gboard">Estilo Gboard (segue o sistema)</string>
+    <string name="keyboard_skin_gboard_light">Estilo Gboard claro</string>
+    <string name="keyboard_skin_gboard_dark">Estilo Gboard escuro</string>
 </resources>
 

@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Näppäinääni ja värinä</string>
     <string name="settings_screen_backup_diagnostics_summary">Asetusten vienti ja tuonti, diagnostiikkaloki</string>
     <string name="settings_screen_info_summary">Tietosuoja, lisenssi, versio, esittely, ominaisuuksien yleiskatsaus</string>
+    <string name="keyboard_skin_title">Näppäimistön ulkoasu</string>
+    <string name="keyboard_skin_summary">Näppäinten, ehdotuspalkin ja paneelien ulkoasu. Klassinen on AdaptKeyn alkuperäinen ulkoasu; Gboard-tyyli käyttää pehmeämpiä värejä, pyöreämpiä näppäimiä ja korostettua Enter-näppäintä.</string>
+    <string name="keyboard_skin_classic">Klassinen</string>
+    <string name="keyboard_skin_gboard">Gboard-tyyli (seuraa järjestelmää)</string>
+    <string name="keyboard_skin_gboard_light">Gboard-tyyli, vaalea</string>
+    <string name="keyboard_skin_gboard_dark">Gboard-tyyli, tumma</string>
 </resources>
 

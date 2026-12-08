@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Klahviheli ja vibratsioon</string>
     <string name="settings_screen_backup_diagnostics_summary">Seadete eksport ja import, diagnostikalogi</string>
     <string name="settings_screen_info_summary">Privaatsus, litsents, versioon, tutvustus, funktsioonide ülevaade</string>
+    <string name="keyboard_skin_title">Klaviatuuri välimus</string>
+    <string name="keyboard_skin_summary">Klahvide, soovituste riba ja paneelide välimus. Klassikaline on AdaptKey algne välimus; Gboardi stiil kasutab pehmemaid värve, ümaramaid klahve ja esiletõstetud sisestusklahvi.</string>
+    <string name="keyboard_skin_classic">Klassikaline</string>
+    <string name="keyboard_skin_gboard">Gboardi stiil (järgib süsteemi)</string>
+    <string name="keyboard_skin_gboard_light">Gboardi stiil, hele</string>
+    <string name="keyboard_skin_gboard_dark">Gboardi stiil, tume</string>
 </resources>
 

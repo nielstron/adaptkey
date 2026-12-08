@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Sauti ya vitufe na mtetemo</string>
     <string name="settings_screen_backup_diagnostics_summary">Kuhamisha na kuleta mipangilio, kumbukumbu ya uchunguzi</string>
     <string name="settings_screen_info_summary">Faragha, leseni, toleo, utangulizi, muhtasari wa vipengele</string>
+    <string name="keyboard_skin_title">Mwonekano wa kibodi</string>
+    <string name="keyboard_skin_summary">Mwonekano wa vitufe, upau wa mapendekezo na paneli. Kawaida ni mwonekano asili wa AdaptKey; mtindo wa Gboard hutumia rangi laini zaidi, vitufe vya mviringo zaidi na kitufe cha Enter kilichoangaziwa.</string>
+    <string name="keyboard_skin_classic">Kawaida</string>
+    <string name="keyboard_skin_gboard">Mtindo wa Gboard (hufuata mfumo)</string>
+    <string name="keyboard_skin_gboard_light">Mtindo wa Gboard, mwangavu</string>
+    <string name="keyboard_skin_gboard_dark">Mtindo wa Gboard, mweusi</string>
 </resources>
 

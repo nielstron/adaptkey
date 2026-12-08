@@ -448,5 +448,11 @@
     <string name="settings_screen_feedback_summary">Tunog ng key at vibration</string>
     <string name="settings_screen_backup_diagnostics_summary">Pag-export at pag-import ng settings, diagnostic log</string>
     <string name="settings_screen_info_summary">Privacy, lisensya, bersyon, pagpapakilala, buod ng mga feature</string>
+    <string name="keyboard_skin_title">Itsura ng keyboard</string>
+    <string name="keyboard_skin_summary">Ang itsura ng mga key, suggestion bar at mga panel. Ang Classic ang orihinal na itsura ng AdaptKey; ang Gboard style ay gumagamit ng mas malambot na kulay, mas bilugang key at naka-highlight na Enter key.</string>
+    <string name="keyboard_skin_classic">Classic</string>
+    <string name="keyboard_skin_gboard">Gboard style (sumusunod sa system)</string>
+    <string name="keyboard_skin_gboard_light">Gboard style, maliwanag</string>
+    <string name="keyboard_skin_gboard_dark">Gboard style, madilim</string>
 </resources>
 

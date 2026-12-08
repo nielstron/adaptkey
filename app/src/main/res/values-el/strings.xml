@@ -508,5 +508,11 @@
     <string name="settings_screen_feedback_summary">Ήχος πλήκτρων και δόνηση</string>
     <string name="settings_screen_backup_diagnostics_summary">Εξαγωγή και εισαγωγή ρυθμίσεων, αρχείο διαγνωστικών</string>
     <string name="settings_screen_info_summary">Απόρρητο, άδεια, έκδοση, εισαγωγή, επισκόπηση λειτουργιών</string>
+    <string name="keyboard_skin_title">Εμφάνιση πληκτρολογίου</string>
+    <string name="keyboard_skin_summary">Η εμφάνιση των πλήκτρων, της γραμμής προτάσεων και των πάνελ. Το Κλασικό είναι η αρχική εμφάνιση του AdaptKey· το στυλ Gboard χρησιμοποιεί πιο απαλά χρώματα, πιο στρογγυλά πλήκτρα και τονισμένο πλήκτρο Enter.</string>
+    <string name="keyboard_skin_classic">Κλασικό</string>
+    <string name="keyboard_skin_gboard">Στυλ Gboard (ακολουθεί το σύστημα)</string>
+    <string name="keyboard_skin_gboard_light">Στυλ Gboard, ανοιχτό</string>
+    <string name="keyboard_skin_gboard_dark">Στυλ Gboard, σκούρο</string>
 </resources>
 
