@@ -4,9 +4,11 @@
 package de.froehlichmedia.adaptkey.settings
 
 import android.os.Looper
+import android.provider.Settings
 import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
+import android.view.inputmethod.InputMethodManager
 import androidx.appcompat.widget.SearchView
 import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
@@ -41,6 +43,10 @@ class SettingsSearchRoboTest {
         // No calibration offer dialog over the root page.
         PreferenceManager.getDefaultSharedPreferences(RuntimeEnvironment.getApplication()).edit()
             .putBoolean(SettingsStore.KEY_CALIBRATION_OFFERED, true).commit()
+        // AdaptKey neither enabled nor current: the root's keyboard-setup row shows "Enable AdaptKey".
+        val application = RuntimeEnvironment.getApplication()
+        shadowOf(application.getSystemService(InputMethodManager::class.java)).setEnabledInputMethodInfoList(emptyList())
+        Settings.Secure.putString(application.contentResolver, Settings.Secure.DEFAULT_INPUT_METHOD, null)
         controller = Robolectric.buildActivity(SettingsActivity::class.java).setup()
         activity = controller.get()
         awaitIndex()
@@ -83,6 +89,10 @@ class SettingsSearchRoboTest {
         return searchView
     }
 
+    /** The root entries: the keyboard-setup row, then one entry per screen. */
+    private fun rootTitles(): List<String> =
+        listOf(activity.getString(R.string.keyboard_setup_enable_title)) + SettingsScreens.all.map { activity.getString(it.titleRes) }
+
     private fun titles(fragment: PreferenceFragmentCompat): List<String> {
         val screen = fragment.preferenceScreen
         return (0 until screen.preferenceCount).map { screen.getPreference(it).title.toString() }
@@ -113,15 +123,18 @@ class SettingsSearchRoboTest {
         activity.onBackPressedDispatcher.onBackPressed()
         val back = shownFragment()
         assertTrue(back.isRoot)
-        assertEquals(SettingsScreens.all.map { activity.getString(it.titleRes) }, titles(back))
+        assertEquals(rootTitles(), titles(back))
         assertTrue(searchItem().isVisible)
     }
 
     @Test
     fun `clearing the query restores the root entries and back closes the search`() {
-        val rootTitles = SettingsScreens.all.map { activity.getString(it.titleRes) }
+        val rootTitles = rootTitles()
+        assertEquals(rootTitles, titles(shownFragment()))
         val searchView = search("export")
         assertEquals(activity.getString(R.string.d278_pref_title), titles(shownFragment()).first())
+        // Search results replace the root entries, the keyboard-setup row included.
+        assertEquals(null, shownFragment().findPreference<Preference>(SettingsActivity.SettingsFragment.KEY_KEYBOARD_SETUP))
 
         searchView.setQuery("", false)
         idle()
@@ -179,7 +192,7 @@ class SettingsSearchRoboTest {
         activity.onBackPressedDispatcher.onBackPressed()
         val root = shownFragment()
         assertTrue(root.isRoot)
-        assertEquals(SettingsScreens.all.map { activity.getString(it.titleRes) }, titles(root))
+        assertEquals(rootTitles(), titles(root))
         assertFalse(searchItem().isActionViewExpanded)
     }
 

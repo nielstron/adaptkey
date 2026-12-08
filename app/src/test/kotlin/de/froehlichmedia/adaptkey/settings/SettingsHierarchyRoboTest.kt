@@ -122,12 +122,15 @@ class SettingsHierarchyRoboTest {
     }
     
     @Test
-    fun `the root lists one entry per screen and has 5 to 9 entries`() {
+    fun `the root lists the keyboard-setup row, then one entry per screen, and has 5 to 9 screens`() {
         val activity = Robolectric.buildActivity(SettingsActivity::class.java).setup().get()
         val root = shownFragment(activity).preferenceScreen
         
         assertTrue(SettingsScreens.all.size in 5..9)
-        assertEquals(SettingsScreens.all.map { it.id }, (0 until root.preferenceCount).map { root.getPreference(it).key })
+        assertEquals(
+            listOf(SettingsActivity.SettingsFragment.KEY_KEYBOARD_SETUP) + SettingsScreens.all.map { it.id },
+            (0 until root.preferenceCount).map { root.getPreference(it).key }
+        )
         for (screen in SettingsScreens.all) {
             assertEquals(screen, SettingsScreens.screenForKey(context, SettingsScreens.entriesOf(context, screen).last().key))
         }

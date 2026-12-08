@@ -458,5 +458,9 @@
     <string name="keyboard_skin_gboard_dark">Gboard style, madilim</string>
     <string name="settings_search_hint">Maghanap sa mga setting</string>
     <string name="settings_search_no_results">Walang tugmang setting</string>
+    <string name="keyboard_setup_enable_title">I-enable ang AdaptKey</string>
+    <string name="keyboard_setup_enable_summary">I-on ang AdaptKey sa mga setting ng keyboard ng system</string>
+    <string name="keyboard_setup_switch_title">Lumipat sa AdaptKey</string>
+    <string name="keyboard_setup_switch_summary">Piliin ang AdaptKey bilang iyong keyboard</string>
 </resources>
 

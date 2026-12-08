@@ -458,5 +458,9 @@
     <string name="keyboard_skin_gboard_dark">Style Gboard sombre</string>
     <string name="settings_search_hint">Rechercher dans les paramètres</string>
     <string name="settings_search_no_results">Aucun paramètre correspondant</string>
+    <string name="keyboard_setup_enable_title">Activer AdaptKey</string>
+    <string name="keyboard_setup_enable_summary">Activez AdaptKey dans les paramètres de clavier du système</string>
+    <string name="keyboard_setup_switch_title">Passer à AdaptKey</string>
+    <string name="keyboard_setup_switch_summary">Choisissez AdaptKey comme clavier</string>
 </resources>
 

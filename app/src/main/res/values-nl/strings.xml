@@ -458,5 +458,9 @@
     <string name="keyboard_skin_gboard_dark">Gboard-stijl donker</string>
     <string name="settings_search_hint">Instellingen doorzoeken</string>
     <string name="settings_search_no_results">Geen overeenkomende instellingen</string>
+    <string name="keyboard_setup_enable_title">AdaptKey inschakelen</string>
+    <string name="keyboard_setup_enable_summary">Schakel AdaptKey in bij de toetsenbordinstellingen van het systeem</string>
+    <string name="keyboard_setup_switch_title">Overschakelen naar AdaptKey</string>
+    <string name="keyboard_setup_switch_summary">Kies AdaptKey als je toetsenbord</string>
 </resources>
 
