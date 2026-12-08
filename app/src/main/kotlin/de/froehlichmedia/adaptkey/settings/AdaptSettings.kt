@@ -173,6 +173,8 @@ import de.froehlichmedia.adaptkey.suggestion.SuggestionConfig
  * @property apostropheKeyMode where the dedicated apostrophe key (D-512 §2.2) sits right of `l`/`m`:
  *           never, on the English-style QWERTY arrangement only (default, D-515's original behaviour), or
  *           on QWERTZ/AZERTY too.
+ * @property showKeyHints whether the keys' corner long-press glyphs are drawn (default **ON**). Draw-only:
+ *           the long-press popup and its default commit work either way.
  * @property showBottomRowEmojiKey D-555: whether the letters page's bottom row carries the dedicated
  *           emoji key right of the combined `!?#` key (default **ON** - the user's revised assessment:
  *           emojis matter, and the row funds the key from the L-02 widening via
@@ -234,6 +236,7 @@ data class AdaptSettings(
     val bottomInsetMode: BottomInsetMode = BottomInsetMode.DEFAULT,
     val apostropheKeyMode: ApostropheKeyMode = ApostropheKeyMode.DEFAULT,
     val showBottomRowEmojiKey: Boolean = true, // D-555: the dedicated bottom-row emoji key (default on)
+    val showKeyHints: Boolean = true, // corner long-press glyphs drawn on keys (draw-only, default on)
     val altPopupHysteresisDp: Int = DEFAULT_ALT_POPUP_HYSTERESIS_DP, // D-614: the alt-popup smear hysteresis
     val layoutFollowsExplicitLanguageSwitch: Boolean = true // D-615: explicit switches take their layout along
 ) {
