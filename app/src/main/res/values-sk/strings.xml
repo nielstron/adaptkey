@@ -464,5 +464,30 @@
     <string name="keyboard_setup_enable_summary">Zapnite AdaptKey v systémových nastaveniach klávesnice</string>
     <string name="keyboard_setup_switch_title">Prepnúť na AdaptKey</string>
     <string name="keyboard_setup_switch_summary">Vyberte AdaptKey ako svoju klávesnicu</string>
+    <string name="net_direct_install">Stiahnuť a nainštalovať</string>
+    <string name="net_direct_update">Stiahnuť a aktualizovať</string>
+    <string name="net_direct_reinstall">Stiahnuť a preinštalovať</string>
+    <string name="net_manual_install">Ručná inštalácia</string>
+    <string name="net_manual_expanded">rozbalené</string>
+    <string name="net_manual_collapsed">zbalené</string>
+    <string name="net_manual_hint">Prípadne si súbor stiahnite v prehliadači a importujte ho sem:</string>
+    <string name="net_progress">Sťahovanie … %1$s / %2$s</string>
+    <string name="net_progress_unknown">Sťahovanie … %1$s</string>
+    <string name="net_installing">Inštalácia …</string>
+    <string name="net_error_network">Žiadne pripojenie. Skontrolujte pripojenie na internet a skúste to znova.</string>
+    <string name="net_error_http">Sťahovanie zlyhalo (odpoveď servera %1$d).</string>
+    <string name="net_error_too_large">Sťahovanie prerušené: súbor je väčší, ako sa čakalo.</string>
+    <string name="net_error_corrupt">Stiahnutý súbor je poškodený (zlyhal kontrolný súčet alebo kontrola archívu). Skúste to znova.</string>
+    <string name="net_error_insecure">Sťahovanie odmietnuté: server presmeroval na nezabezpečenú adresu.</string>
+    <string name="net_error_storage">Nedostatok voľného miesta na stiahnutie.</string>
+    <string name="net_cancelled">Sťahovanie zrušené.</string>
+    <string name="net_busy_other">Iné sťahovanie ešte prebieha. Počkajte, prosím, kým sa skončí.</string>
+    <string name="net_leave_title">Zastaviť sťahovanie?</string>
+    <string name="net_leave_message">Opustením tejto obrazovky sa prebiehajúce sťahovanie zastaví.</string>
+    <string name="net_leave_confirm">Zastaviť sťahovanie</string>
+    <string name="net_leave_keep">Pokračovať v sťahovaní</string>
+    <string name="d280_intro_online">Ďalšie jazyky sú voliteľné stiahnutia (nie sú súčasťou aplikácie, aby zostala malá). Pri jazyku ťuknite na „Stiahnuť a nainštalovať“ – potom funguje úplne offline, ako všetko ostatné v tejto aplikácii.</string>
+    <string name="c06_model_intro_online">Mini-LLM úrovne 3 (C-06) je voliteľný. Model (~273 MB) nie je súčasťou aplikácie. Ťuknutím na „Stiahnuť a nainštalovať“ ho raz stiahnete – potom všetko beží v zariadení.</string>
+    <string name="c06_model_privacy_online">Táto online verzia používa povolenie na internet len na tieto stiahnutia: model pochádza priamo z Hugging Face, je pripnutý na pevnú verziu a overený kontrolným súčtom SHA-256. Samotné písanie nikdy sieť nepoužíva.</string>
 </resources>
 

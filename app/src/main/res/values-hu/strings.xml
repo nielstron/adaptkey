@@ -464,5 +464,30 @@
     <string name="keyboard_setup_enable_summary">Kapcsolja be az AdaptKey-t a rendszer billentyűzetbeállításaiban</string>
     <string name="keyboard_setup_switch_title">Váltás AdaptKey-re</string>
     <string name="keyboard_setup_switch_summary">Válassza az AdaptKey-t billentyűzetként</string>
+    <string name="net_direct_install">Letöltés és telepítés</string>
+    <string name="net_direct_update">Letöltés és frissítés</string>
+    <string name="net_direct_reinstall">Letöltés és újratelepítés</string>
+    <string name="net_manual_install">Kézi telepítés</string>
+    <string name="net_manual_expanded">kibontva</string>
+    <string name="net_manual_collapsed">összecsukva</string>
+    <string name="net_manual_hint">Másik lehetőségként töltsd le a fájlt a böngészőben, és importáld itt:</string>
+    <string name="net_progress">Letöltés … %1$s / %2$s</string>
+    <string name="net_progress_unknown">Letöltés … %1$s</string>
+    <string name="net_installing">Telepítés …</string>
+    <string name="net_error_network">Nincs kapcsolat. Ellenőrizd az internetkapcsolatot, és próbáld újra.</string>
+    <string name="net_error_http">A letöltés sikertelen (szerverválasz: %1$d).</string>
+    <string name="net_error_too_large">Letöltés megszakítva: a fájl nagyobb a vártnál.</string>
+    <string name="net_error_corrupt">A letöltött fájl sérült (sikertelen ellenőrzőösszeg- vagy archívumellenőrzés). Próbáld újra.</string>
+    <string name="net_error_insecure">Letöltés elutasítva: a szerver nem biztonságos címre irányított át.</string>
+    <string name="net_error_storage">Nincs elég szabad tárhely a letöltéshez.</string>
+    <string name="net_cancelled">Letöltés megszakítva.</string>
+    <string name="net_busy_other">Egy másik letöltés még folyamatban van. Várd meg, amíg befejeződik.</string>
+    <string name="net_leave_title">Leállítod a letöltést?</string>
+    <string name="net_leave_message">Ha elhagyod ezt a képernyőt, a folyamatban lévő letöltés leáll.</string>
+    <string name="net_leave_confirm">Letöltés leállítása</string>
+    <string name="net_leave_keep">Letöltés folytatása</string>
+    <string name="d280_intro_online">A további nyelvek opcionális letöltések (nem részei az alkalmazásnak, hogy kicsi maradjon). Koppints egy nyelvnél a „Letöltés és telepítés” gombra – utána teljesen offline működik, mint minden más ebben az alkalmazásban.</string>
+    <string name="c06_model_intro_online">A 3. szintű mini-LLM (C-06) opcionális. A modell (~273 MB) nem része az alkalmazásnak. Koppints a „Letöltés és telepítés” gombra az egyszeri letöltéshez – utána minden az eszközön fut.</string>
+    <string name="c06_model_privacy_online">Ez az online változat az internet-engedélyt csak ezekhez a letöltésekhez használja: a modell közvetlenül a Hugging Face-ről érkezik, rögzített verzióval, SHA-256 ellenőrzőösszeggel ellenőrizve. Maga a gépelés soha nem használja a hálózatot.</string>
 </resources>
 

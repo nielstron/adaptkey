@@ -1,3 +1,4 @@
+import com.android.build.api.artifact.SingleArtifact
 import java.io.FileInputStream
 import java.util.Properties
 
@@ -150,6 +151,22 @@ android {
         }
     }
     
+    // Two builds from one source tree, same applicationId and signing key so a user can switch between them:
+    // "offline" is the provably-offline default (no INTERNET permission, no networking code compiled in);
+    // "online" adds INTERNET (src/online/AndroidManifest.xml) and a direct "Download & install" for language
+    // packs and the mini-LLM model. The flavor-specific code lives in src/offline and src/online.
+    flavorDimensions += "net"
+    productFlavors {
+        create("offline") {
+            dimension = "net"
+            isDefault = true
+        }
+        create("online") {
+            dimension = "net"
+            versionNameSuffix = "-online"
+        }
+    }
+
     signingConfigs {
         // D-223: only defined when keystore.properties actually exists, so a checkout without a release
         // keystore set up yet still configures cleanly - :app:assembleRelease itself would fail without
@@ -196,8 +213,10 @@ android {
     // "app-debug.apk" name unchanged - it is still occasionally useful and was never the point of confusion.
     applicationVariants.all {
         if (buildType.name == "release") {
+            // The offline flavor keeps the established "AdaptKey.apk" name (the GitHub/F-Droid asset).
+            val apkName = if (flavorName == "online") "AdaptKey-online.apk" else "AdaptKey.apk"
             outputs.all {
-                (this as com.android.build.gradle.internal.api.BaseVariantOutputImpl).outputFileName = "AdaptKey.apk"
+                (this as com.android.build.gradle.internal.api.BaseVariantOutputImpl).outputFileName = apkName
             }
         }
     }
@@ -240,4 +259,34 @@ dependencies {
     testImplementation(libs.robolectric)
     testRuntimeOnly(libs.junit.platform.launcher)
     testRuntimeOnly(libs.junit.vintage.engine)
+}
+
+// The offline flavor's guarantee, enforced on every build of it (F-Droid and GitHub ship offline release
+// APKs): its merged manifest must not request INTERNET. The online flavor's own src/online/AndroidManifest.xml
+// is the only place that permission may come from - a library or main-manifest change that pulls it into
+// the offline build fails the build here instead of shipping silently.
+abstract class VerifyNoInternetPermission : DefaultTask() {
+    
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.NONE)
+    abstract val mergedManifest: RegularFileProperty
+    
+    @TaskAction
+    fun verify() {
+        val manifest = mergedManifest.get().asFile
+        if (Regex("\"android\\.permission\\.INTERNET\"").containsMatchIn(manifest.readText())) {
+            throw GradleException("The offline build must not request android.permission.INTERNET: $manifest")
+        }
+    }
+}
+
+androidComponents {
+    onVariants(selector().withFlavor("net" to "offline")) { variant ->
+        val taskName = "verify${variant.name.replaceFirstChar { it.uppercase() }}NoInternetPermission"
+        val verify = tasks.register<VerifyNoInternetPermission>(taskName) {
+            mergedManifest.set(variant.artifacts.get(SingleArtifact.MERGED_MANIFEST))
+        }
+        tasks.matching { it.name == "assemble${variant.name.replaceFirstChar { c -> c.uppercase() }}" }
+            .configureEach { dependsOn(verify) }
+    }
 }
