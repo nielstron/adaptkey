@@ -88,5 +88,11 @@
         android:summary="@string/d191_contacts_suggestions_summary"
         android:defaultValue="false" />
 
+    <SwitchPreferenceCompat
+        android:key="contact_names_enabled"
+        android:title="@string/contact_names_title"
+        android:summary="@string/contact_names_summary"
+        android:defaultValue="false" />
+
 
 </PreferenceScreen>
