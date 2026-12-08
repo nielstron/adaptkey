@@ -43,10 +43,12 @@ class CommitPlannerTest {
         ambiguous: Set<Int> = emptySet(),
         contextSuppresses: Boolean = false,
         provider: DictionarySuggestionProvider = germanProvider,
-        stores: Map<Language, DictionaryStore> = this.stores
+        stores: Map<Language, DictionaryStore> = this.stores,
+        contactNames: Any = Unit
     ) = PipelineSnapshot(
         Language.GERMAN, Language.GERMAN, contextSuppresses, provider, german, repair, providers, stores,
-        previousWord, null, autocorrectEnabled, autoSplitMode, autoCapitalisation = true, spaceAmbiguousIndices = ambiguous
+        previousWord, null, autocorrectEnabled, autoSplitMode, autoCapitalisation = true, spaceAmbiguousIndices = ambiguous,
+        contactNames = contactNames
     )
     
     /** The synchronous chain's steps, in finalizeAndCommit's order, without the raw-coordinate fallback. */
@@ -183,5 +185,12 @@ class CommitPlannerTest {
         // A rebuilt provider (e.g. another aggressiveness level) is a different pipeline even if equal in content.
         val rebuilt = DictionarySuggestionProvider(german, diacriticFolding = Umlaut)
         assertNotEquals(base, snapshot(previousWord = "ich", provider = rebuilt).planKey("hab", false))
+        // A reloaded contact-name index changes what the name-aware provider and TokenRepair decide.
+        val names = Any()
+        assertNotEquals(base, snapshot(previousWord = "ich", contactNames = names).planKey("hab", false))
+        assertEquals(
+            snapshot(previousWord = "ich", contactNames = names).planKey("hab", false),
+            snapshot(previousWord = "ich", contactNames = names).planKey("hab", false)
+        )
     }
 }

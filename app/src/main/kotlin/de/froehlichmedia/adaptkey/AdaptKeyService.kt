@@ -8383,7 +8383,8 @@ class AdaptKeyService : InputMethodService() {
             autocorrectEnabled = settings.autocorrectEnabled,
             autoSplitMode = settings.autoSplitMode,
             autoCapitalisation = settings.autoCapitalisation,
-            spaceAmbiguousIndices = spaceAmbiguousIndices()
+            spaceAmbiguousIndices = spaceAmbiguousIndices(),
+            contactNames = contactNameLexicon.index
         )
     }
     
@@ -8450,7 +8451,8 @@ class AdaptKeyService : InputMethodService() {
         val snapshot = lastPipelineSnapshot?.takeIf {
             lastPipelineInput == input && it.previousWord == previous && it.previousPreviousWord == previousPrevious &&
                 it.provider === provider && it.store === dictionaryStore && it.tokenRepair === tokenRepair &&
-                it.providers === providers && it.stores === stores && it.activeLanguage == activeLanguage
+                it.providers === providers && it.stores === stores && it.activeLanguage == activeLanguage &&
+                it.contactNames === contactNameLexicon.index
         } ?: pipelineSnapshot(selectActiveDictionary("$tokenContextBefore$input"))
         val barrier = dictionaryWriter.barrier()
         // Usually already held from the hot pass; covers a token no hot pass ran for.

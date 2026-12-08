@@ -21,7 +21,7 @@ import de.froehlichmedia.adaptkey.suggestion.SuggestionProvider
  * @property contextSuppressesAutocorrect A-03's foreign-context verdict for the token
  * @property provider the token language's provider
  * @property store the token language's store
- * @property tokenRepair the token language's TokenRepair
+ * @property tokenRepair the token language's TokenRepair (name-aware, like [provider] and [providers])
  * @property providers every installed language's provider
  * @property stores every installed language's store
  * @property previousWord the word before the token
@@ -45,7 +45,13 @@ internal class PipelineSnapshot(
     val autocorrectEnabled: Boolean,
     val autoSplitMode: AutoSplitMode,
     val autoCapitalisation: Boolean,
-    val spaceAmbiguousIndices: Set<Int>
+    val spaceAmbiguousIndices: Set<Int>,
+    /**
+     * The contact-name index the name-aware [provider]/[providers]/[tokenRepair] read when the snapshot
+     * was taken. A reload swaps the index without touching any store's write generation, so it is part of
+     * the plan key: a plan computed against other names is never used.
+     */
+    val contactNames: Any = Unit
 ) {
 
     /**
@@ -57,7 +63,7 @@ internal class PipelineSnapshot(
         return CommitPlanKey(
             typed, previousWord, previousPreviousWord, tokenLanguage, activeLanguage, contextSuppressesAutocorrect,
             autocorrectEnabled, autoSplitMode, autoCapitalisation, revertConfirmed, spaceAmbiguousIndices,
-            PipelineIdentity(provider, store, tokenRepair, providers, stores)
+            PipelineIdentity(provider, store, tokenRepair, providers, stores, contactNames)
         )
     }
 
